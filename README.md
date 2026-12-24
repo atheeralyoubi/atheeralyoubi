@@ -88,6 +88,7 @@ monitoring, short-term prediction, and predictive alerts.
 
 ---
 
+
 ### 02 — Rihal
 
 **Smart Tourism Planning Application**
@@ -100,12 +101,16 @@ itinerary planning and scheduling.
 - Backend development and REST APIs.
 - Firebase Firestore integration.
 - Intelligent itinerary planning.
-- System integration, testing, and deployment.
+- System integration and functional testing.
+- Application deployment using Firebase Hosting and Render.
 
 **Stack:** Python · FastAPI · Firebase · Flutter · Render
 
 **Achievement:** Selected among the Top 9 finalists
 out of 23 projects at MEDAI Hackathon 2026.
+
+[![View Project](https://img.shields.io/badge/View_Project-294764?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atheeralyoubi/Rihal)
+
 
 ---
 
