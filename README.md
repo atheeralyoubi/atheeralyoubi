@@ -131,7 +131,29 @@ booking channels, and revenue.
 
 **Stack:** Power BI · Microsoft Excel
 
-[View Project](https://github.com/atheeralyoubi/hotel-booking-analysis-powerbi)
+
+### 02 — Rihal
+
+**Smart Tourism Planning Application**
+
+A smart tourism application for personalized
+itinerary planning and scheduling.
+
+**My contributions:**
+
+- Backend development and REST APIs.
+- Firebase Firestore integration.
+- Intelligent itinerary planning.
+- System integration and functional testing.
+- Application deployment using Firebase Hosting and Render.
+
+**Stack:** Python · FastAPI · Firebase · Flutter · Render
+
+**Achievement:** Selected among the Top 9 finalists
+out of 23 projects at MEDAI Hackathon 2026.
+
+[![View Project](https://img.shields.io/badge/View_Project-294764?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atheeralyoubi/Rihal)
+
 
 ---
 
