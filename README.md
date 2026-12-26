@@ -131,6 +131,7 @@ booking channels, and revenue.
 
 **Stack:** Power BI · Microsoft Excel
 
+[![View Project](https://img.shields.io/badge/View_Project-294764?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atheeralyoubi/hotel-booking-analysis-powerbi)
 
 ---
 
